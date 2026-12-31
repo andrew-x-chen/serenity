@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrew Chen, MD, PhD | Psychiatrist in New York City</title>
+<meta name="description" content="Dr. Andrew Chen is a board-certified psychiatrist offering therapy and medication management, in person in NYC and by video in New York, New Jersey, and Florida. Evening appointments.">
+<meta name="theme-color" content="#0C1F2B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Andrew Chen, MD, PhD | Psychiatrist in New York City">
+<meta property="og:description" content="Therapy and medication management, in person in NYC and by video in New York, New Jersey, and Florida.">
+<meta property="og:url" content="https://www.serenity-psych.com/">
+<link rel="canonical" href="https://www.serenity-psych.com/">
+<link rel="preload" href="assets/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/andrew-chen-md-portrait.jpg" as="image">
+<script>document.documentElement.classList.add('js');if(location.hash==='#request')document.documentElement.classList.add('on-request');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Physician",
+  "name": "Andrew Chen, MD, PhD",
+  "medicalSpecialty": "Psychiatric",
+  "url": "https://www.serenity-psych.com/",
+  "telephone": "+1-917-818-0038",
+  "email": "andrew@serenity-psych.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "276 5th Avenue",
+    "addressLocality": "New York",
+    "addressRegion": "NY",
+    "postalCode": "10001",
+    "addressCountry": "US"
+  }
+}
+</script>
+<style>
+/* ---------- Fonts (self-hosted, nothing loads from other sites) ---------- */
+@font-face{
+  font-family:"Newsreader";
+  font-style:normal;
+  font-weight:200 800;
+  font-display:swap;
+  src:url("assets/fonts/newsreader-roman.woff2") format("woff2");
+}
+@font-face{
+  font-family:"Newsreader";
+  font-style:italic;
+  font-weight:200 800;
+  font-display:swap;
+  src:url("assets/fonts/newsreader-italic.woff2") format("woff2");
+}
+
+/* ---------- Tokens ---------- */
+:root{
+  --night:#0C1F2B;
+  --deep:#14323E;
+  --nebula:#3D8088;
+  --moon:#F1F4F3;
+  --ink:#14232B;
+  --slate:#48626F;
+  --lamp:#E7C88F;
+  --rule-on-dark:rgba(255,255,255,.2);
+  --rule-on-light:rgba(20,35,43,.18);
+  --text-on-dark:#E9F0F1;
+  --muted-on-dark:rgba(233,240,241,.72);
+  --gutter:clamp(1.25rem,4vw,3.5rem);
+  --edge:max(var(--gutter),calc((100vw - 100rem) / 2));
+  --header-h:4rem;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem;-webkit-text-size-adjust:100%;font-size:clamp(100%,1vw,125%)}
+body{
+  margin:0;
+  background:var(--night);
+  color:var(--ink);
+  font-family:"Newsreader",Georgia,"Times New Roman",serif;
+  font-optical-sizing:auto;
+  font-size:1.125rem;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
+h1,h2,h3,p,dl,dd,ol,ul{margin:0}
+ol,ul{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px}
+[data-tone="light"] :focus-visible{outline-color:var(--nebula)}
+.skip{
+  position:fixed;left:1rem;top:-4rem;z-index:100;
+  background:var(--lamp);color:var(--night);padding:.6rem 1rem;text-decoration:none;
+}
+.skip:focus{top:1rem}
+
+/* ---------- Sky (fixed behind the page; dark sections are windows onto it) ---------- */
+.sky{
+  position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 62% 48% at 72% 18%, rgba(61,128,136,.5), transparent 72%),
+    radial-gradient(ellipse 48% 58% at 12% 88%, rgba(38,92,112,.42), transparent 72%),
+    linear-gradient(180deg,#091822 0%, #0E2632 100%);
+}
+.sky canvas{position:absolute;inset:0;width:100%;height:100%}
+.page{position:relative;z-index:1}
+
+/* ---------- Header ---------- */
+.header{
+  position:fixed;inset:0 0 auto 0;z-index:50;height:var(--header-h);
+  display:flex;align-items:stretch;justify-content:space-between;
+  color:var(--text-on-dark);
+  border-bottom:1px solid transparent;
+  transition:transform .45s var(--ease), background-color .3s, color .3s, border-color .3s;
+  padding:0 calc(var(--edge) - var(--gutter));
+}
+.header.is-scrolled{background:rgba(12,31,43,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom-color:var(--rule-on-dark)}
+.header[data-tone="light"]{color:var(--ink)}
+.header[data-tone="light"].is-scrolled{background:rgba(241,244,243,.92);border-bottom-color:var(--rule-on-light)}
+.header.is-hidden{transform:translateY(-101%)}
+.header__name{
+  display:flex;align-items:center;padding:0 var(--gutter);
+  font-size:1.2rem;font-weight:400;letter-spacing:.01em;text-decoration:none;white-space:nowrap;
+  min-width:0;overflow:hidden;
+}
+.nav{display:flex;align-items:stretch}
+.nav a{
+  position:relative;display:flex;align-items:center;padding:0 1.1rem;
+  font-size:1rem;text-decoration:none;white-space:nowrap;
+  border-left:1px solid var(--rule-on-dark);
+  transition:border-color .3s;
+}
+.header[data-tone="light"] .nav a{border-left-color:var(--rule-on-light)}
+.header:not(.is-scrolled) .nav a{border-left-color:transparent}
+.nav a::after{
+  content:"";position:absolute;left:1.1rem;right:1.1rem;bottom:.95rem;height:1px;background:currentColor;
+  transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease);
+}
+.nav a:hover::after,.nav a[aria-current="true"]::after{transform:scaleX(1)}
+.nav a.nav__cta{background:var(--lamp);color:var(--night);padding:0 1.4rem;border-left-color:transparent}
+.nav a.nav__cta::after{display:none}
+.nav a.nav__cta:hover{background:#F0D7A6}
+.menu-btn{
+  display:none;flex:none;align-items:center;gap:.6rem;padding:0 var(--gutter);
+  background:none;border:0;color:inherit;font:inherit;font-size:1rem;cursor:pointer;
+}
+.menu-btn__bars{position:relative;width:1.35rem;height:.7rem}
+.menu-btn__bars::before,.menu-btn__bars::after{
+  content:"";position:absolute;left:0;right:0;height:1px;background:currentColor;transition:transform .35s var(--ease);
+}
+.menu-btn__bars::before{top:0}
+.menu-btn__bars::after{bottom:0}
+.menu-open .menu-btn__bars::before{transform:translateY(.33rem) rotate(45deg)}
+.menu-open .menu-btn__bars::after{transform:translateY(-.33rem) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:var(--text-on-dark);
+  display:grid;min-height:100svh;
+  grid-template-columns:minmax(0,1.32fr) minmax(0,.88fr);
+  grid-template-rows:minmax(0,1fr) auto auto;
+  grid-template-areas:"head portrait" "body portrait" "facts facts";
+}
+.hero__head{
+  grid-area:head;align-self:end;
+  padding:calc(var(--header-h) + 2rem) var(--gutter) 2.75rem;
+}
+.hero h1{
+  font-weight:300;font-size:clamp(2rem,4.75vw,4.9rem);line-height:1.04;letter-spacing:-.018em;
+}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+.hero h1 .line > span{display:block}
+.hero h1 em{font-style:italic;font-weight:300}
+.hero__body{
+  grid-area:body;
+  border-top:1px solid var(--rule-on-dark);
+  padding:2.25rem var(--gutter) 2.75rem;
+}
+.hero__head,.hero__body{padding-left:var(--edge)}
+.hero__lede{font-size:clamp(1.1rem,1.6vw,1.4rem);line-height:1.45;font-weight:300;letter-spacing:-.005em;max-width:27em}
+.hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.75rem;margin-top:1.75rem}
+.hero__note{margin-top:1rem;font-size:1rem;color:var(--muted-on-dark)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.85rem 1.5rem;border:1px solid transparent;border-radius:2px;
+  font:inherit;font-size:1.05rem;line-height:1.2;text-decoration:none;cursor:pointer;
+  transition:background-color .25s, color .25s, border-color .25s;
+}
+.btn--lamp{background:var(--lamp);color:var(--night)}
+.btn--lamp:hover{background:#F0D7A6}
+.btn--night{background:var(--night);color:var(--text-on-dark)}
+.btn--night:hover{background:var(--deep)}
+.btn--line{border-color:currentColor}
+.btn--line:hover{background:rgba(255,255,255,.1)}
+.hero__portrait{
+  grid-area:portrait;position:relative;overflow:hidden;
+  border-left:1px solid var(--rule-on-dark);
+  min-height:22rem;
+}
+.hero__portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.facts{
+  grid-area:facts;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  border-top:1px solid var(--rule-on-dark);
+  background:rgba(12,31,43,.55);
+  padding:0 calc(var(--edge) - var(--gutter));
+}
+.facts > div{padding:1.4rem var(--gutter) 1.6rem;border-left:1px solid var(--rule-on-dark)}
+.facts > div:first-child{border-left:0}
+.facts dt{font-style:italic;font-size:1rem;color:var(--muted-on-dark)}
+.facts dd{font-size:1.08rem;line-height:1.38;margin-top:.2rem}
+
+/* ---------- Light sheets ---------- */
+.sheet{background:var(--moon);color:var(--ink);border-top:1px solid var(--rule-on-light)}
+.sheet:first-of-type{border-top:0}
+.sheet__grid{
+  display:grid;grid-template-columns:calc(clamp(16rem,33vw,34rem) + var(--edge) - var(--gutter)) minmax(0,1fr);
+}
+.sheet__title{padding:clamp(3rem,7vw,6rem) var(--gutter) clamp(3rem,7vw,6rem) var(--edge)}
+.sheet__title h2{
+  font-weight:300;font-size:clamp(2.1rem,3.7vw,3.3rem);line-height:1.06;letter-spacing:-.014em;
+  position:sticky;top:5.5rem;
+}
+.sheet__main{
+  padding:clamp(3rem,7vw,6rem) var(--edge) clamp(3rem,7vw,6rem) var(--gutter);
+  border-left:1px solid var(--rule-on-light);
+}
+.prose{max-width:38rem}
+.prose p + p{margin-top:1.15em}
+.prose a{text-decoration-color:var(--nebula)}
+.lead{font-size:clamp(1.3rem,1.9vw,1.6rem);line-height:1.4;font-weight:300}
+.small{font-size:1rem;line-height:1.5;color:var(--slate)}
+.edu{margin-top:3rem;max-width:44rem}
+
+/* ruled lists */
+.ruled{border-top:1px solid var(--rule-on-light)}
+.ruled > li, .ruled > div{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:.25rem 2rem;
+  padding:1.05rem 0;border-bottom:1px solid var(--rule-on-light);
+}
+.ruled .k{font-weight:500}
+.ruled .v{color:var(--slate)}
+.two-up{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 3.5rem;max-width:52rem}
+.two-up h3,.block-h{font-size:1rem;font-style:italic;font-weight:400;color:var(--slate);margin-bottom:.7rem}
+.plain-ruled{border-top:1px solid var(--rule-on-light)}
+.plain-ruled li{padding:.8rem 0;border-bottom:1px solid var(--rule-on-light);font-size:1.2rem}
+.plain-ruled li .note{display:block;font-size:1rem;color:var(--slate)}
+.plain-ruled li .note--fine{font-size:.875rem;margin-top:.15rem}
+
+/* ---------- Sky window ---------- */
+.window{height:clamp(5rem,15vh,9rem);border-top:1px solid var(--rule-on-dark)}
+
+/* ---------- Steps ---------- */
+.steps{position:relative;max-width:40rem;padding-left:3.75rem}
+.steps::before,.steps__line{
+  content:"";position:absolute;left:1.1rem;top:.9rem;bottom:.9rem;width:1px;
+}
+.steps::before{background:var(--rule-on-light)}
+.steps__line{background:var(--night);transform:scaleY(0);transform-origin:top}
+.step{position:relative;padding-bottom:2.6rem}
+.step:last-child{padding-bottom:0}
+.step__n{
+  position:absolute;left:-3.75rem;top:-.05rem;width:2.25rem;height:2.25rem;
+  z-index:0;display:grid;place-items:center;
+  font-size:1.05rem;line-height:1;
+  transition:color .4s;
+}
+.step__n::before{
+  content:"";position:absolute;inset:.22rem;z-index:-1;transform:rotate(45deg);
+  background:var(--moon);border:1px solid var(--rule-on-light);
+  transition:background-color .4s, border-color .4s;
+}
+.step.is-reached .step__n{color:var(--text-on-dark)}
+.step.is-reached .step__n::before{background:var(--night);border-color:var(--night)}
+.step h3{font-size:1.5rem;font-weight:400;line-height:1.2}
+.step .meta{font-size:1rem;font-weight:500;color:var(--ink);margin-top:.3rem}
+.step p.desc{margin-top:.6rem}
+
+/* ---------- Fees ---------- */
+.fees{max-width:40rem}
+.fees .ruled > div{grid-template-columns:minmax(0,1fr) auto}
+.fees .v{color:var(--ink);font-variant-numeric:tabular-nums}
+.notice{
+  max-width:40rem;margin-top:2rem;padding:1.25rem 1.4rem;
+  border:1px solid var(--rule-on-light);background:rgba(255,255,255,.55);
+}
+.notice h3{font-size:1.15rem;font-weight:500;margin-bottom:.35rem}
+.qa-list{max-width:40rem;margin-top:2.5rem;border-top:1px solid var(--rule-on-light)}
+.qa{border-bottom:1px solid var(--rule-on-light)}
+.qa summary{
+  display:flex;justify-content:space-between;align-items:center;gap:1.5rem;
+  padding:1.05rem 0;cursor:pointer;list-style:none;font-size:1.2rem;font-weight:400;
+}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary .plus{position:relative;flex:none;width:.95rem;height:.95rem}
+.qa summary .plus::before,.qa summary .plus::after{
+  content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:currentColor;
+  transition:transform .35s var(--ease);
+}
+.qa summary .plus::after{transform:rotate(90deg)}
+.qa[open] summary .plus::after{transform:rotate(0deg)}
+.qa.is-closing summary .plus::after{transform:rotate(90deg)}
+.qa__body{overflow:hidden}
+.qa__body > div{padding:0 2.5rem 1.3rem 0;color:var(--slate)}
+.qa__body p + p{margin-top:.8em}
+.qa__body p.fine{font-size:.9rem;line-height:1.5}
+.qa .plain-ruled{border-top:0;color:var(--ink);margin-right:-2.5rem}
+.qa .plain-ruled li{padding:.55rem 0;font-size:1.08rem}
+.qa .plain-ruled li:last-child{border-bottom:0}
+.qa .fees .ruled{border-top:0}
+.qa .fees .ruled > div:last-child{border-bottom:0}
+.qa .fees .k{color:var(--ink)}
+
+/* ---------- Contact ---------- */
+.contact{color:var(--text-on-dark);border-top:1px solid var(--rule-on-dark)}
+.contact__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.contact__lead{padding:clamp(3.5rem,9vw,7.5rem) var(--gutter) clamp(2.5rem,5vw,4rem) var(--edge)}
+.contact__lead h2{font-weight:300;font-size:clamp(2.5rem,5.2vw,4.6rem);line-height:1.04;letter-spacing:-.018em;max-width:12ch}
+.contact__lead p{margin-top:1.5rem;max-width:30rem;color:var(--muted-on-dark)}
+.contact__ways{margin-top:2.75rem;max-width:30rem;border-top:1px solid var(--rule-on-dark)}
+.way{padding:1.05rem 0;border-bottom:1px solid var(--rule-on-dark)}
+.way dt{font-style:italic;color:var(--muted-on-dark);font-size:1rem}
+.way dd{font-size:clamp(1.15rem,1.6vw,1.35rem);line-height:1.3;font-weight:300}
+.way dd a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s var(--ease)}
+.way dd a:hover{background-size:100% 1px}
+.way .sub{display:block;font-size:1rem;color:var(--muted-on-dark);font-weight:400;margin-top:.2rem}
+.way .sub a{text-decoration:underline;background:none}
+.contact__notes{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  border-top:1px solid var(--rule-on-dark);
+}
+.contact__notes p{grid-column:1/-1;padding:1.4rem var(--gutter);font-size:1rem;line-height:1.5;color:var(--muted-on-dark)}
+.contact__notes p + p{border-left:1px solid var(--rule-on-dark)}
+.contact__notes strong{color:var(--text-on-dark);font-weight:500}
+
+/* ---------- Request form ---------- */
+.request__photo{margin:0;max-width:23rem;aspect-ratio:4/5;overflow:hidden;border:1px solid var(--rule-on-dark)}
+.request__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.request__emergency{margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--rule-on-dark);max-width:23rem;font-size:.9rem;line-height:1.5;color:var(--muted-on-dark)}
+.request__emergency strong{color:var(--text-on-dark);font-weight:500}
+@media (min-width:40.01rem){
+  .request{display:flex;flex-direction:column}
+  .request__photo{position:relative;flex:1 1 0;min-height:18rem;aspect-ratio:auto}
+  .request__photo img{position:absolute;inset:0}
+  .request__emergency{flex:none}
+}
+.request{border-left:1px solid var(--rule-on-dark);padding:clamp(3.5rem,9vw,7.5rem) var(--edge) clamp(2.5rem,5vw,4rem) var(--gutter)}
+.request form{max-width:36rem}
+.request h3{font-size:1.6rem;font-weight:300;line-height:1.2}
+.request__intro{margin-top:.5rem;max-width:32rem;font-size:1rem;line-height:1.5;color:var(--muted-on-dark)}
+.request__row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem}
+.field{margin:1.5rem 0 0;padding:0;border:0;min-width:0}
+.field > label,.field > legend{display:block;padding:0;font-style:italic;font-size:1rem;color:var(--muted-on-dark)}
+.field .opt{font-style:normal;opacity:.7}
+.field input[type="text"],.field input[type="email"],.field input[type="tel"],.field select,.field textarea{
+  display:block;width:100%;margin:0;padding:.4rem 0 .55rem;
+  background-color:transparent;border:0;border-bottom:1px solid var(--rule-on-dark);border-radius:0;
+  color:var(--text-on-dark);font:inherit;font-size:1.2rem;line-height:1.35;
+  transition:border-color .25s, box-shadow .25s;
+}
+.field textarea{resize:vertical;min-height:5.2rem}
+.field input::placeholder,.field textarea::placeholder{color:var(--muted-on-dark);opacity:.7}
+.field textarea::placeholder{font-size:1rem;line-height:1.45}
+.field select{
+  appearance:none;-webkit-appearance:none;cursor:pointer;padding-right:1.5rem;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23E9F0F1' stroke-width='1.2'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right .15rem center;background-size:.75rem;
+}
+.field select:invalid{color:var(--muted-on-dark)}
+.field select option{color:#14232B;background:#fff}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-bottom-color:var(--lamp);box-shadow:0 1px 0 var(--lamp)}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.6rem}
+.chips span{position:relative}
+.chips input{position:absolute;left:50%;bottom:0;width:1px;height:1px;opacity:0}
+.chips label{
+  display:inline-flex;padding:.5rem .95rem;border:1px solid var(--rule-on-dark);border-radius:2px;
+  font-size:1.05rem;line-height:1.2;cursor:pointer;
+  transition:background-color .2s, color .2s, border-color .2s;
+}
+.chips label:hover{border-color:var(--text-on-dark)}
+.chips input:checked + label{background:var(--lamp);border-color:var(--lamp);color:var(--night)}
+.chips input:focus-visible + label{outline:2px solid var(--lamp);outline-offset:3px}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.request__send{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:2rem}
+.request__fine{max-width:22rem;font-size:.95rem;line-height:1.45;color:var(--muted-on-dark)}
+.request__status{margin-top:1rem;font-size:1rem;color:var(--lamp)}
+.request__status:empty{display:none}
+.request__done{max-width:36rem}
+.request__done:focus{outline:none}
+.request__done h3{font-size:clamp(1.8rem,3vw,2.4rem)}
+.request__done p{margin-top:1rem;max-width:30rem;color:var(--muted-on-dark)}
+.btn[disabled]{opacity:.6;cursor:default}
+
+/* ---------- Request page (its own view at #request) ---------- */
+.request__open{margin-top:1.75rem}
+.request-page{color:var(--text-on-dark);border-top:1px solid var(--rule-on-dark)}
+.request-page__inner{
+  display:grid;grid-template-columns:calc(clamp(16rem,33vw,34rem) + var(--edge) - var(--gutter)) minmax(0,1fr);
+  padding-top:var(--header-h);
+}
+.request-page__lead{padding:clamp(2rem,6vw,4.5rem) var(--gutter) clamp(3rem,7vw,5rem) var(--edge)}
+.request-page__main{
+  padding:calc(clamp(2rem,6vw,4.5rem) + 3.6rem) var(--edge) clamp(3rem,7vw,5rem) var(--gutter);
+  border-left:1px solid var(--rule-on-dark);
+}
+.request-page__back{margin-bottom:2rem;font-size:1rem;color:var(--muted-on-dark)}
+.request-page form{max-width:36rem}
+.request-page form > .request__row:first-child .field{margin-top:0}
+.request-page h3{font-weight:300;line-height:1.1}
+.request-page__lead h3{font-size:clamp(2.1rem,3.7vw,3.3rem);line-height:1.06;letter-spacing:-.014em}
+.request-page__lead .request__intro{margin-top:1.1rem;font-size:1.125rem}
+.request-page.is-done .request-page__lead .request__intro{display:none}
+.request-page .contact__notes p{max-width:calc(36rem + var(--edge) + var(--gutter));padding-left:var(--edge);font-size:.9rem}
+.js .request-page{display:none}
+.js.on-request .request-page{display:flex;flex-direction:column;min-height:100svh;border-top:0}
+.js.on-request .request-page__inner{flex:1}
+.js.on-request main > :not(.request-page){display:none}
+
+/* ---------- Footer ---------- */
+.footer{background:var(--night);color:var(--muted-on-dark);border-top:1px solid var(--rule-on-dark);font-size:1rem;line-height:1.5}
+.footer__grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:2rem;padding:2.5rem var(--gutter) 1.5rem}
+.footer__name{font-size:1.25rem;color:var(--text-on-dark)}
+.footer__legal{margin-top:.9rem;max-width:34rem}
+.footer__legal p + p{margin-top:.6rem}
+.footer nav{display:flex;flex-direction:column;align-items:flex-end;gap:.15rem;font-size:1.2rem}
+.footer nav a{color:var(--text-on-dark);text-decoration:none}
+.footer nav a:hover{text-decoration:underline}
+.footer__base{padding:1.25rem var(--gutter) 2rem var(--edge)}
+
+/* ---------- Mobile action bar ---------- */
+.actionbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;
+  grid-template-columns:minmax(0,2fr) minmax(0,1fr);background:var(--night);color:var(--text-on-dark);
+  border-top:1px solid var(--rule-on-dark);
+  transform:translateY(101%);transition:transform .45s var(--ease);
+  padding-bottom:env(safe-area-inset-bottom);
+}
+.actionbar.is-shown{transform:none}
+.actionbar a{padding:.95rem .75rem;text-align:center;text-decoration:none;font-size:1.05rem;white-space:nowrap}
+.actionbar a:first-child{background:var(--lamp);color:var(--night)}
+
+/* ---------- Motion (only when JavaScript is running) ---------- */
+.js [data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .9s var(--ease), transform .9s var(--ease);transition-delay:calc(var(--i,0) * 90ms)}
+.js [data-reveal].is-in{opacity:1;transform:none}
+.js .hero h1 .line > span{transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.js .hero h1 .line:nth-child(2) > span{transition-delay:.12s}
+.js .hero__body > *{opacity:0;transform:translateY(12px);transition:opacity .9s var(--ease) .45s, transform .9s var(--ease) .45s}
+.js .hero__body > *:nth-child(2){transition-delay:.58s}
+.js .hero__body > *:nth-child(3){transition-delay:.7s}
+.js .hero__portrait img{clip-path:inset(0 0 100% 0);transform:scale(1.06);transition:clip-path 1.3s var(--ease) .15s, transform 1.8s var(--ease) .15s}
+.js .facts > div{opacity:0;transition:opacity .9s var(--ease);transition-delay:calc(.75s + var(--i,0) * 90ms)}
+.js.is-loaded .hero h1 .line > span{transform:none}
+.js.is-loaded .hero__body > *{opacity:1;transform:none}
+.js.is-loaded .hero__portrait img{clip-path:inset(0 0 0 0);transform:none}
+.js.is-loaded .facts > div{opacity:1}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .js [data-reveal],.js .hero h1 .line > span,.js .hero__body > *,.js .hero__portrait img,.js .facts > div{
+    opacity:1 !important;transform:none !important;clip-path:none !important;transition:none !important;
+  }
+  .header,.actionbar{transition:none}
+  .steps__line{transform:none !important}
+}
+
+/* ---------- Narrow screens ---------- */
+@media (max-width: 60rem){
+  .nav{
+    position:fixed;inset:var(--header-h) 0 0 0;flex-direction:column;align-items:stretch;
+    background:var(--night);color:var(--text-on-dark);
+    padding:1rem 0 2rem;overflow:auto;
+    visibility:hidden;opacity:0;transition:opacity .3s, visibility 0s .3s;
+  }
+  .menu-open .nav{visibility:visible;opacity:1;transition:opacity .3s}
+  .nav a, .header[data-tone="light"] .nav a, .header:not(.is-scrolled) .nav a{
+    border-left:0;border-bottom:1px solid var(--rule-on-dark);padding:1.1rem var(--gutter);font-size:1.6rem;font-weight:300;
+  }
+  .nav a::after{display:none}
+  .nav a.nav__cta{margin:1.5rem var(--gutter) 0;justify-content:center;border-bottom:0;font-size:1.2rem;font-weight:400;padding:1rem}
+  .menu-btn{display:flex}
+  .menu-open #header{background:var(--night);color:var(--text-on-dark);transform:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom-color:var(--rule-on-dark)}
+  .menu-open{overflow:hidden}
+}
+@media (max-width: 58rem){
+  .facts > div{padding-left:1.25rem;padding-right:1.25rem}
+  .facts > div:first-child{padding-left:var(--gutter)}
+}
+@media (max-width: 52rem){
+  body{font-size:1.0625rem}
+  .hero{min-height:0}
+  .facts{grid-template-columns:minmax(0,1.32fr) minmax(0,.88fr)}
+  .facts > div:nth-child(odd){border-left:0;padding-left:var(--gutter)}
+  .facts > div:nth-child(n+3){border-top:1px solid var(--rule-on-dark)}
+  .sheet__grid{grid-template-columns:minmax(0,1fr)}
+  .sheet__title{padding-bottom:0}
+  .sheet__title h2{position:static}
+  .sheet__main{border-left:0;padding-top:1.75rem}
+  .two-up{grid-template-columns:minmax(0,1fr)}
+  .ruled > li, .ruled > div{grid-template-columns:minmax(0,1fr)}
+  .fees .ruled > div{grid-template-columns:minmax(0,1fr) auto}
+  .request-page__inner{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+  .request-page__lead{padding-bottom:0}
+  .request-page__lead h3{font-size:2.3rem}
+  .request-page__main{border-left:0;padding-top:1.5rem}
+  .request-page form > .request__row:first-child .field{margin-top:0}
+  .contact__notes{grid-template-columns:minmax(0,1fr)}
+  .contact__notes p + p{border-left:0;border-top:1px solid var(--rule-on-dark)}
+  .footer__grid{grid-template-columns:minmax(0,1fr)}
+  .footer nav{align-items:flex-start}
+  .footer__base{padding-bottom:5rem}
+  .actionbar{display:grid}
+}
+@media (max-width: 47rem){
+  .hero__actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.75rem;max-width:24rem}
+  .hero__actions .btn{padding-left:1rem;padding-right:1rem;white-space:nowrap}
+}
+@media (max-width: 40rem){
+  .hero{
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto auto auto auto;
+    grid-template-areas:"head" "portrait" "body" "facts";
+  }
+  .hero h1{font-size:clamp(1.75rem,9.1vw,2.45rem)}
+  .facts{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}
+  .hero__head{padding:calc(var(--header-h) + 1.5rem) var(--gutter) 1.5rem}
+  .hero__portrait{
+    border-left:0;border-top:1px solid var(--rule-on-dark);min-height:0;
+    height:clamp(14rem,40vh,22rem);height:clamp(14rem,40svh,22rem);
+  }
+  .hero__portrait img{object-position:50% 22%}
+  .hero__body{padding:1.5rem var(--gutter) 2.25rem}
+  .hero__actions{margin-top:1.25rem}
+  .contact__grid{grid-template-columns:minmax(0,1fr)}
+  .contact__lead{padding-bottom:2.5rem}
+  .request{border-left:0;border-top:1px solid var(--rule-on-dark)}
+  .request__row{grid-template-columns:minmax(0,1fr)}
+  .request-page form > .request__row:first-child .field + .field{margin-top:1.5rem}
+}
+@media (min-width: 30.01rem) and (max-width: 40rem){
+  .hero__portrait{height:clamp(17rem,62vw,72vh);height:clamp(17rem,62vw,72svh)}
+}
+@media (max-width: 23rem){
+  .hero__actions{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width: 21.5rem){
+  .header__name{font-size:1.08rem;padding-right:.5rem}
+  .menu-btn{padding-left:.5rem}
+  .facts dd{font-size:1rem}
+  .facts > div:nth-child(odd){padding-right:.5rem}
+}
+@media (min-width: 100rem){
+  .sheet__main--split{
+    display:grid;grid-template-columns:minmax(0,38rem) minmax(0,22rem);
+    gap:0 clamp(3rem,5vw,5.5rem);align-items:start;
+  }
+  .sheet__main--split .edu{margin-top:.5rem}
+  .sheet__main--split .ruled > li{grid-template-columns:minmax(0,1fr);gap:0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<div class="sky" aria-hidden="true"><canvas id="sky"></canvas></div>
+
+<header class="header" id="header" data-tone="dark">
+  <a class="header__name" href="#top">Andrew Chen, MD, PhD</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">
+    <span class="menu-btn__label">Menu</span><span class="menu-btn__bars" aria-hidden="true"></span>
+  </button>
+  <nav class="nav" id="nav" aria-label="Sections">
+    <a href="#about">About</a>
+    
+    <a href="#start">Getting started</a>
+    <a href="#faq">FAQ</a>
+    <a href="#request" class="nav__cta">Request a consultation</a>
+  </nav>
+</header>
+
+<div class="page" id="top">
+<main>
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" data-tone="dark" aria-label="Introduction">
+    <div class="hero__head">
+      <h1>
+        <span class="line"><span>Psychiatry and therapy,</span></span>
+        <span class="line"><span><em>personalized for you.</em></span></span>
+      </h1>
+    </div>
+    <div class="hero__body">
+      <p class="hero__lede">Mental health shouldn't be one size fits all. At Serenity Psychiatry, your care is tailored to empower you to best achieve your goals.</p>
+      <div class="hero__actions">
+        <a class="btn btn--lamp" href="#request">Request a consultation</a>
+        <a class="btn btn--line" href="mailto:andrew@serenity-psych.com">Email me</a>
+      </div>
+    </div>
+    <div class="hero__portrait">
+      <img src="assets/andrew-chen-md-portrait.jpg" width="1600" height="1740" alt="Dr. Andrew Chen, smiling, in a gray jacket and glasses">
+    </div>
+    <dl class="facts">
+      <div style="--i:0"><dt>Where</dt><dd>Midtown Manhattan<br>(5th Ave at 30th)<br>or via telehealth</dd></div>
+      <div style="--i:1"><dt>When</dt><dd>Flexible, primarily evening hours</dd></div>
+      <div style="--i:2"><dt>Licensed in</dt><dd>New York<br>New Jersey<br>Florida</dd></div>
+      <div style="--i:3"><dt>Insurance</dt><dd>Out of network,<br>I provide superbills for reimbursement</dd></div>
+    </dl>
+  </section>
+
+  <!-- ============ About ============ -->
+  <section class="sheet" id="about" data-tone="light" data-spy>
+    <div class="sheet__grid">
+      <div class="sheet__title"><h2 data-reveal>About</h2></div>
+      <div class="sheet__main sheet__main--split">
+        <div class="prose" data-stagger>
+          <p class="lead">I'm Dr. Andrew Chen, a board-certified psychiatrist. I offer both therapy and medication management, so your care can come from one person who understands the whole picture.</p>
+          <p>I believe seeking support is an act of strength. My aim is to foster a collaborative space where you feel heard, and to help you build the life you want and flourish.</p>
+          <p>Alongside my practice, I'm a research scientist at Motif Neurotech, where I work on developing new technologies for treating depression, as well as an Assistant Clinical Professor of Psychiatry at Mount Sinai Icahn School of Medicine. My academic work keeps me up to date with the latest advances in neuroscience, and informs the evidence-based recommendations I offer in my practice.</p>
+        </div>
+
+        <div class="edu">
+          <p class="block-h" data-reveal>Education and training</p>
+          <ul class="ruled" data-stagger>
+            <li><span class="k">Psychiatry Residency</span><span class="v">NewYork-Presbyterian / Columbia</span></li>
+            <li><span class="k">Doctor of Medicine</span><span class="v">Columbia University</span></li>
+            <li><span class="k">Doctor of Philosophy</span><span class="v">Columbia University</span></li>
+            <li><span class="k">Bachelor of Science in Physics</span><span class="v">Massachusetts Institute of Technology</span></li>
+            <li><span class="k">Fellowship in Neuroscience</span><span class="v">Leon Levy Foundation</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Sky window ============ -->
+  <div class="window" data-tone="dark" aria-hidden="true"></div>
+
+  <!-- ============ Getting started ============ -->
+  <section class="sheet" id="start" data-tone="light" data-spy>
+    <div class="sheet__grid">
+      <div class="sheet__title"><h2 data-reveal>How we start</h2></div>
+      <div class="sheet__main">
+        <div class="steps" id="steps">
+          <span class="steps__line" aria-hidden="true"></span>
+          <ol>
+          <li class="step" data-reveal>
+            <span class="step__n" aria-hidden="true">1</span>
+            <h3>A brief phone call</h3>
+            <p class="meta">Complimentary, 10 to 15 minutes</p>
+            <p class="desc">We'll talk about your needs and goals, review scheduling and fees, and get a sense of whether we'd work well together.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__n" aria-hidden="true">2</span>
+            <h3>A comprehensive evaluation</h3>
+            <p class="meta">One hour, typically in-person</p>
+            <p class="desc">We'll discuss what brings you in, your background, and your goals for treatment. I listen carefully and ask a lot of questions, then share my recommendations. Together, we'll create a plan that feels right for you.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__n" aria-hidden="true">3</span>
+            <h3>Ongoing sessions</h3>
+            <p class="meta">Therapy, medication, or both</p>
+            <p class="desc">Psychotherapy sessions are around 1 hour, usually once a week. Medication management sessions are 30 minutes, usually monthly, and include proactive monitoring of treatment benefits and side effects, and your overall holistic well-being.</p>
+          </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Sky window ============ -->
+  <div class="window" data-tone="dark" aria-hidden="true"></div>
+
+  <!-- ============ Fees ============ -->
+  <section class="sheet" id="faq" data-tone="light" data-spy>
+    <div class="sheet__grid">
+      <div class="sheet__title"><h2 data-reveal>Common questions</h2></div>
+      <div class="sheet__main">
+        <div class="qa-list" style="margin-top:0" data-reveal>
+          
+          <details class="qa">
+            <summary>What approaches do you use?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="qa__body"><div>
+              <p style="margin-bottom:.4rem">I draw from a wide range of therapeutic modalities. Here are a few that I have typically found most effective:</p>
+              <ul class="plain-ruled">
+                <li>Cognitive behavioral therapy (CBT)</li>
+                <li>Exposure and response prevention for OCD</li>
+                <li>Executive skills training for ADHD</li>
+                <li>Acceptance and commitment therapy (ACT)</li>
+                <li>Supportive and psychodynamic therapy</li>
+                
+              </ul>
+            </div></div>
+          </details>
+          <details class="qa">
+            <summary>Do you take insurance?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="qa__body"><div>
+              <p>I am not in-network with any insurance plans. If your plan has out-of-network benefits, you may be eligible for reimbursement. How much depends on your specific plan. Please contact me for more information about my current fees.</p>
+            </div></div>
+          </details>
+          <details class="qa">
+            <summary>How does reimbursement work?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="qa__body"><div>
+              <p>I'll give you a detailed receipt, called a superbill, with the information your insurer needs. You can submit it with your insurer's out-of-network claim form.</p>
+              <p class="fine"><strong>Good Faith Estimate.</strong> If you don't have insurance, or you aren't using insurance to pay for your care, the federal No Surprises Act gives you the right to a written Good Faith Estimate of what your care is expected to cost. You will receive one once an appointment is scheduled. For more information, visit <a href="https://www.cms.gov/nosurprises/consumers">cms.gov/nosurprises/consumers</a> or call 1-800-985-3059.</p>
+            </div></div>
+          </details>
+          <details class="qa">
+            <summary>Where can you see patients?<span class="plus" aria-hidden="true"></span></summary>
+            <div class="qa__body"><div>
+              <ul class="plain-ruled">
+                <li>New York<span class="note">In person at my Midtown Manhattan office,<br>or by telehealth</span></li>
+                <li>New Jersey<span class="note">By telehealth</span></li>
+                <li>Florida<span class="note">By telehealth, as a registered out-of-state telehealth provider.</span><span class="note note--fine"><a href="https://flhealthsource.gov/telehealth/">Florida Department of Health telehealth information</a></span></li>
+              </ul>
+            </div></div>
+          </details>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Contact ============ -->
+  <section class="contact" id="contact" data-tone="dark" data-spy>
+    <div class="contact__grid">
+      <div class="contact__lead">
+        <h2 data-reveal>When you're ready, reach out.</h2>
+        <p data-reveal>Send a request and I'll get back to you promptly to arrange a free phone consultation. I'd be honored to help you move forward.</p>
+        <p class="request__open" data-reveal><a class="btn btn--lamp" href="#request">Open the request form</a></p>
+        <dl class="contact__ways" data-stagger>
+          <div class="way"><dt>Email</dt><dd><a href="mailto:andrew@serenity-psych.com">andrew@serenity-psych.com</a></dd></div>
+          <div class="way"><dt>Office</dt><dd>276 5th Avenue, New York, NY 10001
+            </dd></div>
+          <div class="way"><dt>Phone</dt><dd>(917) 818-0038</dd></div>
+        </dl>
+      </div>
+      <div class="request">
+        <figure class="request__photo" data-reveal>
+          <img src="assets/andrew-chen-md-outdoors.jpg" width="882" height="1361" loading="lazy" alt="Dr. Andrew Chen, smiling, outdoors in a blue striped shirt">
+        </figure>
+        <p class="request__emergency" data-reveal><strong>In an emergency.</strong> I can't respond to emergencies through the request form, by phone, or by email. If you are in crisis, call or text 988, call 911, or go to the nearest emergency room.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Request page (shown on its own at #request) ============ -->
+  <section class="request-page" id="request" data-tone="dark" aria-label="Request a consultation">
+      <div class="request-page__inner">
+        <div class="request-page__lead">
+          <p class="request-page__back"><a href="#top">Back to the main page</a></p>
+          <h3>Request a consultation</h3>
+          <p class="request__intro">Tell me a little about what you're looking for. I'll reach out promptly to discuss next steps.</p>
+        </div>
+        <div class="request-page__main">
+        <form id="requestForm" data-reveal>
+          <div class="request__row">
+            <div class="field"><label for="req-name">Name</label><input id="req-name" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="req-email">Email</label><input id="req-email" name="email" type="email" autocomplete="email" required></div>
+          </div>
+          <div class="request__row">
+            <div class="field"><label for="req-phone">Phone</label><input id="req-phone" name="phone" type="tel" autocomplete="tel" required></div>
+            <div class="field"><label for="req-dob">Date of birth</label><input id="req-dob" name="dob" type="text" autocomplete="bday" inputmode="numeric" maxlength="10" placeholder="MM/DD/YYYY" pattern="\d{1,2}[\/.\-]\d{1,2}[\/.\-]\d{4}" title="MM/DD/YYYY" required></div>
+          </div>
+          <fieldset class="field">
+            <legend>Looking for</legend>
+            <div class="chips">
+              <span><input type="radio" id="req-seek-therapy" name="seeking" value="Therapy" required><label for="req-seek-therapy">Therapy</label></span>
+              <span><input type="radio" id="req-seek-meds" name="seeking" value="Medication management"><label for="req-seek-meds">Medication management</label></span>
+              <span><input type="radio" id="req-seek-both" name="seeking" value="Both"><label for="req-seek-both">Both</label></span>
+              <span><input type="radio" id="req-seek-unsure" name="seeking" value="Not sure yet"><label for="req-seek-unsure">Not sure yet</label></span>
+            </div>
+          </fieldset>
+          
+          <div class="field"><label for="req-message">Reason for consultation</label><textarea id="req-message" name="message" rows="3" placeholder="A sentence or two is plenty. Your request and all information will be kept confidential." required></textarea></div>
+          <div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="request__send">
+            <button class="btn btn--lamp" id="requestSend" type="submit">Send request</button>
+          </div>
+          <p class="request__status" id="requestStatus" role="status"></p>
+        </form>
+        <div class="request__done" id="requestDone" tabindex="-1" hidden>
+          <h3>Thank you. Your request is on its way.</h3>
+        </div>
+        </div>
+      </div>
+    <div class="contact__notes">
+      <p><strong>In an emergency.</strong> I can't respond to emergencies through this form, by phone, or by email. If you are in crisis, call or text 988, call 911, or go to the nearest emergency room.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer" data-tone="dark">
+  <p class="footer__base">&copy; <span id="year">2026</span> Andrew Chen, MD, PhD</p>
+</footer>
+</div>
+
+<div class="actionbar" id="actionbar">
+  <a href="#request">Request a consultation</a>
+  <a href="mailto:andrew@serenity-psych.com">Email</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var root = document.documentElement;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var clamp = function(v,a,b){ return Math.min(b, Math.max(a, v)); };
+
+  /* ----- footer year ----- */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* ----- hero entrance ----- */
+  var loaded = function(){ root.classList.add("is-loaded"); };
+  if (document.fonts && document.fonts.ready) {
+    var done = false;
+    var go = function(){ if (!done) { done = true; requestAnimationFrame(loaded); } };
+    document.fonts.ready.then(go);
+    setTimeout(go, 900);
+  } else { setTimeout(loaded, 60); }
+
+  /* ----- reveal on scroll ----- */
+  document.querySelectorAll("[data-stagger]").forEach(function(group){
+    Array.prototype.forEach.call(group.children, function(child, i){
+      child.style.setProperty("--i", i);
+      child.setAttribute("data-reveal", "");
+    });
+  });
+  var revealEls = document.querySelectorAll("[data-reveal]");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add("is-in"); });
+  }
+
+  /* ----- header: tone, hide on scroll down, section highlight ----- */
+  var header = document.getElementById("header");
+  var toned = Array.prototype.slice.call(document.querySelectorAll("[data-tone]")).filter(function(el){ return el !== header; });
+  var spied = Array.prototype.slice.call(document.querySelectorAll("[data-spy]"));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav a"));
+  var steps = document.getElementById("steps");
+  var stepLine = steps ? steps.querySelector(".steps__line") : null;
+  var stepEls = steps ? Array.prototype.slice.call(steps.querySelectorAll(".step")) : [];
+  var actionbar = document.getElementById("actionbar");
+  var contact = document.getElementById("contact");
+  var hero = document.querySelector(".hero");
+  var lastY = window.scrollY, ticking = false, skyScroll = 0;
+
+  function update(){
+    ticking = false;
+    var y = window.scrollY, vh = window.innerHeight, hh = header.offsetHeight;
+
+    var tone = "dark";
+    for (var i = 0; i < toned.length; i++) {
+      var r = toned[i].getBoundingClientRect();
+      if (r.top <= hh / 2 && r.bottom > hh / 2) { tone = toned[i].getAttribute("data-tone"); break; }
+    }
+    header.setAttribute("data-tone", tone);
+    header.classList.toggle("is-scrolled", y > 8);
+
+    if (!root.classList.contains("menu-open")) {
+      if (y > lastY + 4 && y > vh * 0.5) header.classList.add("is-hidden");
+      else if (y < lastY - 4 || y < 8) header.classList.remove("is-hidden");
+    }
+
+    var current = "";
+    for (var j = 0; j < spied.length; j++) {
+      var sr = spied[j].getBoundingClientRect();
+      if (sr.top <= vh * 0.4 && sr.bottom > vh * 0.4) { current = spied[j].id; break; }
+    }
+    navLinks.forEach(function(a){
+      if (a.getAttribute("href") === "#" + current) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    });
+
+    if (steps && stepLine) {
+      var st = steps.getBoundingClientRect();
+      var p = reduce.matches ? 1 : clamp((vh * 0.62 - st.top) / st.height, 0, 1);
+      stepLine.style.transform = "scaleY(" + p.toFixed(4) + ")";
+      stepEls.forEach(function(s){
+        var top = s.getBoundingClientRect().top - st.top;
+        s.classList.toggle("is-reached", p * st.height >= top + 4 || reduce.matches);
+      });
+    }
+
+    if (actionbar && hero && contact) {
+      var pastHero = hero.getBoundingClientRect().bottom < vh * 0.35;
+      var atContact = contact.getBoundingClientRect().top < vh * 0.75;
+      actionbar.classList.toggle("is-shown", pastHero && !atContact);
+    }
+
+    skyScroll = y;
+    lastY = y;
+  }
+  function onScroll(){ if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  update();
+
+  /* ----- mobile menu ----- */
+  var menuBtn = document.getElementById("menuBtn");
+  function setMenu(open){
+    root.classList.toggle("menu-open", open);
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.querySelector(".menu-btn__label").textContent = open ? "Close" : "Menu";
+  }
+  menuBtn.addEventListener("click", function(){ setMenu(!root.classList.contains("menu-open")); });
+  navLinks.forEach(function(a){ a.addEventListener("click", function(){ setMenu(false); }); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") setMenu(false); });
+
+  /* ----- request page: the form is its own view at #request ----- */
+  var mainY = 0, clickedAt = 0;
+  function showView(hash){
+    var on = hash === "#request";
+    if (on === root.classList.contains("on-request")) return;
+    var viaClick = Date.now() - clickedAt < 600;
+    if (on) mainY = window.scrollY;
+    root.classList.toggle("on-request", on);
+    root.style.scrollBehavior = "auto";
+    if (on) window.scrollTo(0, 0);
+    else {
+      var target = hash && hash.length > 1 ? document.getElementById(hash.slice(1)) : null;
+      if (!viaClick) window.scrollTo(0, mainY);          /* Back button: return to where they were */
+      else if (target) target.scrollIntoView();
+      else window.scrollTo(0, 0);
+    }
+    requestAnimationFrame(function(){ root.style.scrollBehavior = ""; onScroll(); });
+  }
+  document.addEventListener("click", function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a) return;
+    var href = a.getAttribute("href");
+    clickedAt = Date.now();
+    /* wait a tick so the browser records the scroll position of the view being left first */
+    setTimeout(function(){ showView(href); }, 0);
+  });
+  window.addEventListener("hashchange", function(){ showView(location.hash); });
+  showView(location.hash);
+
+  /* ----- animated questions ----- */
+  document.querySelectorAll("details.qa").forEach(function(d){
+    var summary = d.querySelector("summary"), body = d.querySelector(".qa__body"), anim = null;
+    summary.addEventListener("click", function(e){
+      if (reduce.matches || !body.animate) return;
+      e.preventDefault();
+      if (anim) { anim.cancel(); anim = null; }
+      if (!d.open) {
+        d.open = true;
+        var h = body.offsetHeight;
+        anim = body.animate({ height: ["0px", h + "px"], opacity: [0, 1] }, { duration: 360, easing: "cubic-bezier(.2,.7,.2,1)" });
+        anim.onfinish = function(){ anim = null; };
+      } else {
+        var h2 = body.offsetHeight;
+        d.classList.add("is-closing");
+        anim = body.animate({ height: [h2 + "px", "0px"], opacity: [1, 0] }, { duration: 260, easing: "ease" });
+        anim.onfinish = function(){ d.open = false; d.classList.remove("is-closing"); anim = null; };
+        anim.oncancel = function(){ d.classList.remove("is-closing"); };
+      }
+    });
+  });
+
+  /* ----- consultation request form -----
+     Sends straight from the visitor's browser to a Google Form.
+     Fill in REQUEST_FORM once the Google Form exists. */
+  var REQUEST_FORM = {
+    action: "https://docs.google.com/forms/d/e/1FAIpQLScX5acEc0NkQmQb4smEhZXfMvtKqZc3P7Sn80vMkqosA0oNVg/formResponse",
+    entries: {
+      name: "entry.502897977", email: "entry.272469719", phone: "entry.724333479",
+      dob: "entry.891204437", seeking: "entry.1988669555", message: "entry.1059545947"
+    }
+  };
+  var reqForm = document.getElementById("requestForm");
+  if (reqForm) {
+    var reqStatus = document.getElementById("requestStatus");
+    var reqDone = document.getElementById("requestDone");
+    var reqBtn = document.getElementById("requestSend");
+    reqForm.addEventListener("submit", function(e){
+      e.preventDefault();
+      if (reqForm.elements.website.value) return;   /* spam trap: people never see this field */
+      if (!REQUEST_FORM.action) {
+        reqStatus.textContent = "This form is not connected yet, so nothing was sent. Please email andrew@serenity-psych.com instead.";
+        return;
+      }
+      var body = new URLSearchParams();
+      Object.keys(REQUEST_FORM.entries).forEach(function(key){
+        var id = REQUEST_FORM.entries[key], field = reqForm.elements[key];
+        if (id && field && field.value) body.append(id, field.value);
+      });
+      reqBtn.disabled = true;
+      reqBtn.textContent = "Sending";
+      reqStatus.textContent = "";
+      fetch(REQUEST_FORM.action, { method: "POST", mode: "no-cors", body: body })
+        .then(function(){
+          reqForm.reset();
+          reqForm.hidden = true;
+          reqDone.hidden = false;
+          var reqPage = document.getElementById("request");
+          if (reqPage) reqPage.classList.add("is-done");
+          reqDone.focus();
+        })
+        .catch(function(){
+          reqBtn.disabled = false;
+          reqBtn.textContent = "Send request";
+          reqStatus.textContent = "Your request did not go through. Please email andrew@serenity-psych.com instead.";
+        });
+    });
+  }
+
+  /* ----- date of birth: slashes fill in as digits are typed ----- */
+  var dob = document.getElementById("req-dob");
+  if (dob) {
+    var dobLen = 0;
+    dob.addEventListener("input", function(){
+      var v = dob.value, grew = v.length > dobLen, m;
+      if (grew && (dob.selectionStart == null || dob.selectionStart === v.length)) {
+        if ((m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v))) v = m[2] + "/" + m[3] + "/" + m[1];
+        else if ((m = /^(\d{2})(\d{2})(\d{4})$/.exec(v))) v = m[1] + "/" + m[2] + "/" + m[3];
+        else {
+          v = v.replace(/([\/.\-])[\/.\-]+$/, "$1");
+          v = v.replace(/^(\d{2})(\d)$/, "$1/$2").replace(/^(\d{1,2})([\/.\-])(\d{2})(\d)$/, "$1$2$3$2$4");
+          if (/^\d{2}$/.test(v)) v += "/";
+          else if ((m = /^\d{1,2}([\/.\-])\d{2}$/.exec(v))) v += m[1];
+        }
+        if (v !== dob.value) dob.value = v;
+      }
+      dobLen = dob.value.length;
+    });
+  }
+
+  /* ----- night sky: stars turning slowly around a pole, like a long evening ----- */
+  var canvas = document.getElementById("sky");
+  if (canvas && canvas.getContext) {
+    var ctx = canvas.getContext("2d");
+    var W = 0, H = 0, dpr = 1, stars = [], pole = { x: 0, y: 0 }, angle = 0, lastT = 0, raf = 0;
+    var darkVisible = true;
+
+    var seed = 20261229;
+    var rnd = function(){ seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+
+    function build(){
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = canvas.clientWidth; H = canvas.clientHeight;
+      canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      pole.x = W * 0.74; pole.y = -H * 0.18;
+      var maxR = Math.sqrt(Math.pow(Math.max(pole.x, W - pole.x), 2) + Math.pow(H - pole.y, 2)) + 20;
+      var diskArea = Math.PI * maxR * maxR;
+      var n = Math.round(clamp(diskArea / 1500, 700, 4200));
+      seed = 20261229; stars = [];
+      for (var i = 0; i < n; i++) {
+        var mag = Math.pow(rnd(), 3.2);
+        stars.push({
+          r: Math.sqrt(rnd()) * maxR,
+          a: rnd() * Math.PI * 2,
+          size: 0.6 + mag * 1.9,
+          alpha: 0.32 + mag * 0.68,
+          tw: 0.4 + rnd() * 1.4,
+          ph: rnd() * Math.PI * 2,
+          warm: rnd() < 0.12
+        });
+      }
+    }
+
+    function draw(t){
+      ctx.clearRect(0, 0, W, H);
+      var rot = angle + skyScroll * 0.00016;
+      for (var i = 0; i < stars.length; i++) {
+        var s = stars[i];
+        var x = pole.x + Math.cos(s.a + rot) * s.r;
+        var y = pole.y + Math.sin(s.a + rot) * s.r;
+        if (x < -4 || x > W + 4 || y < -4 || y > H + 4) continue;
+        var tw = reduce.matches ? 1 : 0.78 + 0.22 * Math.sin(t * 0.001 * s.tw + s.ph);
+        ctx.globalAlpha = s.alpha * tw;
+        ctx.fillStyle = s.warm ? "#F6E3BE" : "#EAF4F6";
+        if (s.size < 1.15) { ctx.fillRect(x, y, s.size, s.size); }
+        else { ctx.beginPath(); ctx.arc(x, y, s.size * 0.6, 0, 6.2832); ctx.fill(); }
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    function frame(t){
+      raf = 0;
+      var dt = lastT ? Math.min(t - lastT, 80) : 16;
+      lastT = t;
+      angle += dt * 0.0000135;
+      if (darkVisible) draw(t);
+      schedule();
+    }
+    function schedule(){
+      if (!raf && !document.hidden && !reduce.matches) raf = requestAnimationFrame(frame);
+    }
+
+    build(); draw(0); schedule();
+
+    var resizeTimer = 0;
+    window.addEventListener("resize", function(){
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function(){ build(); draw(performance.now()); }, 120);
+    });
+    document.addEventListener("visibilitychange", function(){ lastT = 0; schedule(); });
+    if (reduce.addEventListener) reduce.addEventListener("change", function(){ draw(performance.now()); schedule(); });
+    window.addEventListener("scroll", function(){ if (reduce.matches) requestAnimationFrame(function(){ draw(0); }); }, { passive: true });
+
+    if ("IntersectionObserver" in window) {
+      var visible = new Set();
+      var dio = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){ if (e.isIntersecting) visible.add(e.target); else visible.delete(e.target); });
+        darkVisible = visible.size > 0;
+      });
+      document.querySelectorAll('.page [data-tone="dark"]').forEach(function(el){ dio.observe(el); });
+    }
+  }
+})();
+</script>
+</body>
+</html>
